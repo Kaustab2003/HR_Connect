@@ -1,0 +1,155 @@
+# ====================================
+# Environment
+# ====================================
+.env
+.env.*
+!.env.example
+
+# ====================================
+# Python
+# ====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ====================================
+# Virtual Environment
+# ====================================
+venv/
+ENV/
+.env
+.python-version
+
+# ====================================
+# IDEs and Editors
+# ====================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-*
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+*.code-workspace
+
+# ====================================
+# Logs and databases
+# ====================================
+*.log
+*.sqlite3
+*.db
+logs/
+
+# ====================================
+# Local Development
+# ====================================
+.DS_Store
+Thumbs.db
+
+# ====================================
+# Streamlit
+# ====================================
+.streamlit/
+
+# ====================================
+# Supabase
+# ====================================
+.supabase/
+
+# ====================================
+# Jupyter Notebooks
+# ====================================
+.ipynb_checkpoints
+*.ipynb
+
+# ====================================
+# Testing
+# ====================================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ====================================
+# Build and Deploy
+# ====================================
+build/
+dist/
+*.spec
+
+# ====================================
+# Documentation
+# ====================================
+docs/_build/
+
+# ====================================
+# Local development overrides
+# ====================================
+local_settings.py
+local_config.py
+
+# ====================================
+# System Files
+# ====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ====================================
+# Project Specific
+# ====================================
+# Local media and uploads
+media/
+uploads/
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+*~
+
+# Local development overrides
+.local/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment files (except example)
+.env
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints

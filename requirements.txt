@@ -1,0 +1,49 @@
+# Core
+streamlit
+supabase
+python-dotenv
+python-jose[cryptography]
+python-multipart
+python-dateutil
+python-decouple
+
+# Data Processing
+pandas
+numpy
+openpyxl  # For Excel support
+
+# Visualizations
+plotly
+plotly-express
+matplotlib
+
+# PDF Generation
+fpdf2
+reportlab
+
+# Streamlit Extensions
+streamlit-aggrid
+streamlit-option-menu
+streamlit-extras
+streamlit-js-eval
+streamlit-authenticator
+
+# Email
+emails
+Jinja2
+
+# Geolocation
+geopy
+requests
+
+# Date/Time
+pytz
+python-slugify
+
+# Security
+passlib[bcrypt]
+python-keycloak
+
+# Testing
+pytest
+pytest-cov

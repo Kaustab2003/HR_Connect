@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background-color: #4e8ef7;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 5px 5px 0 0;
+        }
+        .content {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-top: none;
+            border-radius: 0 0 5px 5px;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #4e8ef7;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Welcome to HR Connect Pro+</h1>
+    </div>
+    <div class="content">
+        <p>Hello {{ employee_name }},</p>
+        
+        <p>Your HR Connect Pro+ account has been created successfully. You can now access the HR portal using the following credentials:</p>
+        
+        <p><strong>Email:</strong> {{ employee_email }}<br>
+        <strong>Temporary Password:</strong> {{ temp_password }}</p>
+        
+        <p>For security reasons, please change your password after your first login.</p>
+        
+        <div style="text-align: center;">
+            <a href="{{ login_url }}" class="button">Login to HR Portal</a>
+        </div>
+        
+        <p>If you have any questions or need assistance, please contact the HR department.</p>
+        
+        <p>Best regards,<br>HR Team</p>
+    </div>
+    
+    <div class="footer">
+        <p>This is an automated message. Please do not reply to this email.</p>
+    </div>
+</body>
+</html>
